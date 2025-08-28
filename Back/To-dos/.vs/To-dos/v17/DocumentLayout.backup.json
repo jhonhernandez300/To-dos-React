@@ -1,7 +1,17 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\To-dos\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6846A14-BC67-4CF2-82B5-6B4DD570645E}|..\\Helpers\\Helpers.csproj|c:\\users\\usuario\\documents\\react mis proyectos\\prueba\\back\\helpers\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DF58C36-564B-44FC-B3A5-0B602442D302}|..\\Entities\\Entities.csproj|c:\\users\\usuario\\documents\\react mis proyectos\\prueba\\back\\entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B548E3C-4CB7-47D4-A128-5527DCF63890}|..\\DataAccess\\DataAccess.csproj|c:\\users\\usuario\\documents\\react mis proyectos\\prueba\\back\\dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +19,44 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\Helpers\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\Helpers\\Class1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\Helpers\\Class1.cs",
+              "RelativeToolTip": "..\\Helpers\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:47:23.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\Entities\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\Entities\\Class1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\Entities\\Class1.cs",
+              "RelativeToolTip": "..\\Entities\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:47:01.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\DataAccess\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\DataAccess\\Class1.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\React Mis proyectos\\Prueba\\Back\\DataAccess\\Class1.cs",
+              "RelativeToolTip": "..\\DataAccess\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:46:41.958Z"
             }
           ]
         }
